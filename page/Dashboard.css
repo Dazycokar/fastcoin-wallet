@@ -1,0 +1,92 @@
+.dashboard {
+  max-width: 700px;
+  margin: 2rem auto;
+  background-color: #1e1e1e;
+  color: #fff;
+  padding: 2rem;
+  border-radius: 12px;
+  box-shadow: 0 0 15px rgba(0, 0, 0, 0.5);
+}
+
+h2, h3 {
+  text-align: center;
+}
+
+.wallet-info p {
+  margin: 0.5rem 0;
+}
+
+.wallet-actions {
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+  align-items: center;
+  margin: 1rem 0;
+}
+
+.wallet-actions input {
+  padding: 0.5rem;
+  border-radius: 8px;
+  border: 1px solid #555;
+  width: 120px;
+  background: #2a2a2a;
+  color: #fff;
+}
+
+.wallet-actions button {
+  padding: 0.5rem 1rem;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  color: #fff;
+}
+
+.wallet-actions button:first-of-type {
+  background-color: #4caf50;
+}
+
+.wallet-actions button:last-of-type {
+  background-color: #f44336;
+}
+
+.error {
+  color: #ff5252;
+  text-align: center;
+  margin-bottom: 1rem;
+}
+
+.transaction-history {
+  margin-top: 2rem;
+  overflow-x: auto;
+}
+
+.transaction-history table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.transaction-history th,
+.transaction-history td {
+  padding: 0.5rem;
+  text-align: left;
+  border-bottom: 1px solid #555;
+}
+
+.transaction-history th {
+  background: #2a2a2a;
+}
+
+.btn-logout {
+  margin-top: 1.5rem;
+  width: 100%;
+  padding: 0.7rem;
+  background-color: #ff5722;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  color: white;
+}
+
+.btn-logout:hover {
+  background-color: #e64a19;
+}

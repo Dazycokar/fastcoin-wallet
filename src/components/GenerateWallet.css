@@ -1,0 +1,120 @@
+.generate-wallet {
+   min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 60px 20px;
+   width: 100%;
+    top: 0;
+  left: 0;
+  position: absolute;
+   overflow: hidden;
+  background: linear-gradient(135deg, #020024, #090979, #00d4ff);
+  
+}
+
+.wallet-card {
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(14px);
+  border-radius: 18px;
+  padding: 30px;
+  width: 100%;
+  max-width: 420px;
+  color: #fff;
+  box-shadow: 0 25px 50px rgba(0, 0, 0, 0.5);
+}
+
+.wallet-card h2 {
+  text-align: center;
+  margin-bottom: 8px;
+}
+
+.wallet-card p {
+  text-align: center;
+  font-size: 14px;
+  opacity: 0.85;
+  margin-bottom: 20px;
+}
+
+.wallet-card input {
+  width: 100%;
+  padding: 14px;
+  margin-bottom: 14px;
+  border-radius: 10px;
+  border: none;
+  outline: none;
+  font-size: 14px;
+}
+
+.btn-primary {
+  width: 100%;
+  background: #00ffa3;
+  color: #000;
+  border: none;
+  padding: 14px;
+  border-radius: 30px;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.btn-primary:hover {
+  background: #00e594;
+}
+
+.field {
+  margin-bottom: 14px;
+}
+
+.field label {
+  font-size: 12px;
+  opacity: 0.8;
+}
+
+.key-box {
+  background: rgba(0, 0, 0, 0.4);
+  padding: 12px;
+  border-radius: 8px;
+  word-break: break-all;
+  font-size: 12px;
+}
+
+.small {
+  font-size: 11px;
+}
+
+.warning label {
+  color: #ff6b6b;
+}
+
+.error {
+  color: #ff6b6b;
+  font-size: 13px;
+  text-align: center;
+}
+
+.success {
+  color: #00ffa3;
+  text-align: center;
+}
+
+.note {
+  font-size: 12px;
+  opacity: 0.7;
+  margin-top: 10px;
+  text-align: center;
+}
+
+.btn-secondary {
+  margin-top: 10px;
+  background: transparent;
+  border: 1px solid #888;
+  color: #fff;
+  padding: 8px 14px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.btn-secondary:hover {
+  background: rgba(255, 255, 255, 0.15);
+}

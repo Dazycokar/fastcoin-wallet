@@ -1,0 +1,106 @@
+.wallet-login {
+   min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 60px 20px;
+   width: 100%;
+    top: 0;
+  left: 0;
+  position: absolute;
+   overflow: hidden;
+  background: linear-gradient(135deg, #0a0f2c, #050816);
+}
+
+.wallet-card {
+  width: 100%;
+  max-width: 420px;
+  padding: 30px;
+  border-radius: 16px;
+  background: rgba(255, 255, 255, 0.08);
+  backdrop-filter: blur(12px);
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.6);
+  color: white;
+}
+
+.wallet-card h2 {
+  text-align: center;
+  margin-bottom: 5px;
+}
+
+.wallet-card p {
+  text-align: center;
+  font-size: 14px;
+  opacity: 0.85;
+}
+
+.wallet-card input {
+  width: 100%;
+  padding: 12px;
+  margin-top: 14px;
+  border-radius: 10px;
+  border: none;
+  outline: none;
+}
+
+.btn-primary {
+  width: 100%;
+  margin-top: 20px;
+  padding: 12px;
+  border-radius: 10px;
+  border: none;
+  font-weight: bold;
+  cursor: pointer;
+  background: linear-gradient(135deg, #4da6ff, #007bff);
+  color: white;
+}
+
+.error {
+  margin-top: 10px;
+  color: #ff6b6b;
+  font-size: 14px;
+}
+
+.login-hint {
+  margin-top: 18px;
+  text-align: center;
+  font-size: 14px;
+}
+
+.login-hint span {
+  color: #4da6ff;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.login-hint span:hover {
+  text-decoration: underline;
+}
+
+
+.secret-input-wrapper {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 15px;
+}
+
+.secret-input-wrapper input {
+  flex: 1;
+  padding: 10px;
+  font-size: 16px;
+}
+
+.toggle-secret-btn {
+  padding: 10px 15px;
+  font-size: 14px;
+  cursor: pointer;
+  background-color: #eee;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+.toggle-secret-btn:hover {
+  background-color: #ddd;
+}
+
